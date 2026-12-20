@@ -13,4 +13,4 @@ Easiest ways to put it online (both free):
                 then Settings > Pages > Deploy from branch > main > / (root).
 
 To change the WhatsApp number later, open index.html and edit the line:
-  const WA = '15559416640';
+  const WA = '97577761548';
